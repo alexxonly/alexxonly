@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Save URL</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="saveForm" class="container">
+    <h2>Save Current Page</h2>
+
+    <div class="url-preview" id="urlPreview">
+      <strong>URL:</strong> <span id="currentUrl">Loading...</span>
+    </div>
+
+    <div class="form-group">
+      <label for="folderSelect">Folder/Category:</label>
+      <div class="folder-input-group">
+        <select id="folderSelect">
+          <option value="">No folder</option>
+        </select>
+        <button id="newFolderBtn" class="icon-btn" title="Create new folder">+</button>
+      </div>
+      <input type="text" id="newFolderInput" placeholder="New folder name" style="display: none;">
+    </div>
+
+    <div class="form-group">
+      <label for="noteInput">Notes (keyword-heavy):</label>
+      <textarea id="noteInput" rows="4" placeholder="Add keywords and notes about this page..."></textarea>
+    </div>
+
+    <div class="button-group">
+      <button id="keepBtn" class="primary-btn">Keep</button>
+      <button id="cancelBtn" class="secondary-btn">Cancel</button>
+    </div>
+  </div>
+
+  <div id="successMessage" class="container success-container" style="display: none;">
+    <div class="success-icon">✓</div>
+    <h2>Saved Successfully!</h2>
+    <p>Your URL has been saved.</p>
+    <button id="viewAllBtn" class="primary-btn">View All Saved URLs</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
